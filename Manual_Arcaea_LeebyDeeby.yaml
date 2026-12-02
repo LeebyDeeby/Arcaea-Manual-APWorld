@@ -1,0 +1,390 @@
+﻿# Q. What is this file?
+# A. This file contains options which allow you to configure your multiworld experience while allowing
+#    others to play how they want as well.
+#
+# Q. How do I use it?
+# A. The options in this file are weighted. This means the higher number you assign to a value, the
+#    more chances you have for that option to be chosen. For example, an option like this:
+#
+#    map_shuffle:
+#      on: 5
+#      off: 15
+#
+#    Means you have 5 chances for map shuffle to occur, and 15 chances for map shuffle to be turned
+#    off.
+#
+# Q. I've never seen a file like this before. What characters am I allowed to use?
+# A. This is a .yaml file. You are allowed to use most characters.
+#    To test if your yaml is valid or not, you can use this website:
+#        http://www.yamllint.com/
+#    You can also verify that your Archipelago options are valid at this site:
+#        https://archipelago.gg/check
+
+# Your name in-game, limited to 16 characters.
+#     {player} will be replaced with the player's slot number.
+#     {PLAYER} will be replaced with the player's slot number, if that slot number is greater than 1.
+#     {number} will be replaced with the counter value of the name.
+#     {NUMBER} will be replaced with the counter value of the name, if the counter value is greater than 1.
+name: Player{number}
+
+# Used to describe your yaml. Useful if you have multiple files.
+description: Default Manual_Arcaea_LeebyDeeby Template
+
+game: Manual_Arcaea_LeebyDeeby
+requires:
+  version: 0.6.7 # Version of Archipelago required for this yaml to work as expected.
+
+Manual_Arcaea_LeebyDeeby:
+  ################
+  # Game Options #
+  ################
+  progression_balancing:
+    # A system that can move progression earlier, to try and prevent the player from getting stuck and bored early.
+    # 
+    # A lower setting means more getting stuck. A higher setting means less getting stuck.
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 0
+    # Maximum value is 99
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-0-99: 0 # random value between 0 and 99
+    disabled: 0 # equivalent to 0
+    normal: 50 # equivalent to 50
+    extreme: 0 # equivalent to 99
+
+  accessibility:
+    # Set rules for reachability of your items/locations.
+    # 
+    # **Full:** ensure everything can be reached and acquired.
+    # 
+    # **Minimal:** ensure what is needed to reach your goal can be acquired.
+    full: 50
+    minimal: 0
+
+  goal:
+    # Act 1 - Complete packs Eternal Core, Vicious Labyrinth, Luminous Sky, Adverse Prelude, Black Fate, Final Verdict, and reach Silent Answer.
+    # Goal level is Callima Karma, unlocked after beating Testify and the other two Silent Answer levels.
+    # Act 2 - Complete packs Lasting Eden 1 and 2, Absolute Nihil, Lucent Historia, Liminal Eclipse, and reach Divine Oblivion.
+    # Goal level is ⊥⊬ (Sacrosanct), unlocked after beating DEINOS PHAINEN.
+    # Arcaea - Both Callima Karma and Sacrosanct must be beaten in order to goal.
+    # Note: Pack Append Shifting Veil is not required, as it plays no major part in the vanilla game's story.
+    act i - creation: 50
+    act ii - catastrophe: 0
+    arcaea: 0
+
+  death_link:
+    # When you die, everyone who enabled death link dies. Of course, the reverse is true too.
+    'false': 50
+    'true': 0
+
+  include_act_1:
+    # Include all of Main Story Act 1
+    'false': 50
+    'true': 0
+
+  include_act_2:
+    # Include all of Main Story Act 2 (except for Shifting Veil, see notes for 'goal')
+    'false': 50
+    'true': 0
+
+  side_story_crimson_solace:
+    # Include side story pack: Crimson Solace
+    'false': 50
+    'true': 0
+
+  side_story_ambivalent_vision:
+    # Include side story pack: Ambivalent Vision
+    'false': 50
+    'true': 0
+
+  side_story_binary_enfold:
+    # Include side story pack: Binary Enfold
+    'false': 50
+    'true': 0
+
+  side_story_shared_time:
+    # Include side story pack append: Shared Time
+    'false': 50
+    'true': 0
+
+  side_story_absolute_reason:
+    # Include side story pack: Absolute Reason
+    'false': 50
+    'true': 0
+
+  side_story_sunset_radiance:
+    # Include side story pack: Sunset Radiance
+    'false': 50
+    'true': 0
+
+  side_story_ephemeral_page:
+    # Include side story pack: Ephemeral Page
+    'false': 50
+    'true': 0
+
+  side_story_the_journey_onwards:
+    # Include side story pack append: The Journey Onwards
+    'false': 50
+    'true': 0
+
+  side_story_esoteric_order:
+    # Include side story pack: Esoteric Order
+    'false': 50
+    'true': 0
+
+  side_story_pale_tapestry:
+    # Include side story pack append: Pale Tapestry
+    'false': 50
+    'true': 0
+
+  side_story_light_of_salvation:
+    # Include side story pack append: Light of Salvation
+    'false': 50
+    'true': 0
+
+  side_story_divided_heart:
+    # Include side story pack: Divided Heart
+    'false': 50
+    'true': 0
+
+  side_story_extant_anima:
+    # Include side story pack: Extant Anima
+    'false': 50
+    'true': 0
+
+  side_story_chapter_experientia:
+    # Include side story pack append: Chapter Experientia
+    'false': 50
+    'true': 0
+
+  #####################
+  # MacGuffin Options #
+  #####################
+  songs_to_unlock_pragmatism:
+    # How many songs in Eternal Core must be completed on any difficulty to unlock its boss song, PRAGMATISM.
+    # 
+    # McGuffin name: 'Pragmatic Memory'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 8
+    6: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-8: 0 # random value between 1 and 8
+
+  songs_to_unlock_grievous_lady:
+    # How many songs in Vicious Labyrinth must be completed on any difficulty to unlock its boss song, Grievous Lady.
+    # 
+    # McGuffin name: 'Grievous Anomaly'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 5
+    4: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-5: 0 # random value between 1 and 5
+
+  songs_to_unlock_fracture_ray:
+    # How many songs in Luminous Sky must be completed on any difficulty to unlock its boss song, Fracture Ray.
+    # 
+    # McGuffin name: 'Fractured Shard'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 5
+    4: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-5: 0 # random value between 1 and 5
+
+  songs_to_unlock_ringed_genesis:
+    # How many songs in Adverse Prelude must be completed on any difficulty to unlock its boss song, Ringed Genesis.
+    # 
+    # McGuffin name: 'Ringed Premonition'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 4
+    3: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-4: 0 # random value between 1 and 4
+
+  songs_to_unlock_tempestissimo:
+    # How many songs in Black Fate must be completed on any difficulty to unlock its boss song, Tempestissimo.
+    # 
+    # McGuffin name: 'Storm of Glass Shards'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 5
+    4: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-5: 0 # random value between 1 and 5
+
+  songs_to_unlock_testify:
+    # How many songs in Final Verdict must be completed on any difficulty to unlock its boss song, Testify.
+    # 
+    # McGuffin name: 'Fragment of Hikari's Blade'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 5
+    5: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-5: 0 # random value between 1 and 5
+
+  songs_to_unlock_callima_karma:
+    # How many songs in Silent Answer must be completed on any difficulty to unlock its boss song, Callima Karma.
+    # 
+    # McGuffin name: 'Perfect Wish'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 2
+    2: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-2: 0 # random value between 1 and 2
+
+  songs_to_unlock_abstruse_dilemma:
+    # How many songs in Lasting Eden must be completed on any difficulty to unlock its boss song, Abstruse Dilemma.
+    # 
+    # McGuffin name: 'Abstruse Remnant'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 4
+    3: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-4: 0 # random value between 1 and 4
+
+  songs_to_unlock_arghena:
+    # How many songs in Severed Eden must be completed on any difficulty to unlock its boss song, Arghena.
+    # 
+    # McGuffin name: 'Edenic Irruption'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 4
+    3: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-4: 0 # random value between 1 and 4
+
+  songs_to_unlock_alter_ego:
+    # How many songs in Absolute Nihil must be completed on any difficulty to unlock its boss song, ALTER EGO.
+    # 
+    # McGuffin name: 'Nihilistic Irruption'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 4
+    3: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-4: 0 # random value between 1 and 4
+
+  songs_to_unlock_designant:
+    # How many songs in Lucent Historia must be completed on any difficulty to unlock its boss song, Designant.
+    # 
+    # McGuffin name: 'Lucent Ascension'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 5
+    4: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-5: 0 # random value between 1 and 5
+
+  songs_to_unlock_undying_macula:
+    # How many songs in Liminal Eclipse must be completed on any difficulty to unlock its boss song, Undying Macula.
+    # 
+    # McGuffin name: 'Undying Singularity'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 4
+    3: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-4: 0 # random value between 1 and 4
+
+  songs_to_unlock_deinos_phainein:
+    # How many songs in Divine Oblivion must be completed on any difficulty to unlock its boss song, DEINOS PHAINEIN.
+    # 
+    # McGuffin name: 'Sigil of the Abyss'
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 1
+    # Maximum value is 5
+    5: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-1-5: 0 # random value between 1 and 5
+
+  ###########################
+  # Item & Location Options #
+  ###########################
+  local_items:
+    # Forces these items to be in their native world.
+    []
+
+  non_local_items:
+    # Forces these items to be outside their native world.
+    []
+
+  start_inventory:
+    # Start with the specified amount of these items. Example: "Bomb: 1"
+    {}
+
+  start_inventory_from_pool:
+    # Start with the specified amount of these items and don't place them in the world. Example: "Bomb: 1"
+    # 
+    # The game decides what the replacement items will be.
+    {}
+
+  start_hints:
+    # Start with these item's locations prefilled into the ``!hint`` command.
+    []
+
+  start_location_hints:
+    # Start with these locations and their item prefilled into the ``!hint`` command.
+    []
+
+  exclude_locations:
+    # Prevent these locations from having an important item.
+    []
+
+  priority_locations:
+    # Prevent these locations from having an unimportant item.
+    []
+
+  item_links:
+    # Share part of your item pool with other players.
+    []
+
+  plando_items:
+    # Generic items plando.
+    []

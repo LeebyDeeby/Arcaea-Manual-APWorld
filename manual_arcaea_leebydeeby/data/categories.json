@@ -1,0 +1,185 @@
+{
+    "Beyond": {
+		"hidden": true
+    },
+	"Inscribed": {
+		"hidden": true
+	},
+	"Act 1": {
+		"yaml_option": ["include_act_1"], "sort_key": "1"
+	},
+	"1A - Eternal Core": {
+		"yaml_option": ["include_act_1"], "sort_key": "1a"
+	},
+	"1B - Vicious Labyrinth": {
+		"yaml_option": ["include_act_1"], "sort_key": "1b"
+	},
+	"1C - Luminous Sky": {
+		"yaml_option": ["include_act_1"], "sort_key": "1c"
+	},
+	"1D - Adverse Prelude": {
+		"yaml_option": ["include_act_1"], "sort_key": "1d"
+	},
+	"1E - Black Fate": {
+		"yaml_option": ["include_act_1"], "sort_key": "1e"
+	},
+	"1F - Final Verdict": {
+		"yaml_option": ["include_act_1"], "sort_key": "1f"
+	},
+	"1F - Silent Answer": {
+		"yaml_option": ["include_act_1"], "sort_key": "1g"
+	},
+	"Act 2": {
+		"yaml_option": ["include_act_2"], "sort_key": "2"
+	},
+	"2A - Lasting Eden": {
+		"yaml_option": ["include_act_2"], "sort_key": "2a"
+	},
+	"2B - Severed Eden": {
+		"yaml_option": ["include_act_2"], "sort_key": "2b"
+	},
+	"2C - Absolute Nihil": {
+		"yaml_option": ["include_act_2"], "sort_key": "2c"
+	},
+	"2D - Lucent Historia": {
+		"yaml_option": ["include_act_2"], "sort_key": "2d"
+	},
+	"2E - Liminal Eclipse": {
+		"yaml_option": ["include_act_2"], "sort_key": "2e"
+	},
+	"2F - Divine Oblivion": {
+		"yaml_option": ["include_act_2"], "sort_key": "2f"
+	},
+	"Eternal Core Level": {
+		"yaml_option": ["include_act_1"], "sort_key": "1a"
+	},
+	"Vicious Labyrinth Level": {
+		"yaml_option": ["include_act_1"], "sort_key": "1b"
+	},
+	"Luminous Sky Level": {
+		"yaml_option": ["include_act_1"], "sort_key": "1c"
+	},
+	"Adverse Prelude Level": {
+		"yaml_option": ["include_act_1"], "sort_key": "1d"
+	},
+	"Black Fate Level": {
+		"yaml_option": ["include_act_1"], "sort_key": "1e"
+	},
+	"Final Verdict Level": {
+		"yaml_option": ["include_act_1"], "sort_key": "1f"
+	},
+	"Silent Answer Level": {
+		"yaml_option": ["include_act_1"], "sort_key": "1g"
+	},
+	"Lasting Eden Level": {
+		"yaml_option": ["include_act_2"], "sort_key": "2a"
+	},
+	"Severed Eden Level": {
+		"yaml_option": ["include_act_2"], "sort_key": "2b"
+	},
+	"Absolute Nihil Level": {
+		"yaml_option": ["include_act_2"], "sort_key": "2c"
+	},
+	"Lucent Historia Level": {
+		"yaml_option": ["include_act_2"], "sort_key": "2d"
+	},
+	"Liminal Eclipse Level": {
+		"yaml_option": ["include_act_2"], "sort_key": "2e"
+	},
+	"Divine Oblivion Level": {
+		"yaml_option": ["include_act_2"], "sort_key": "2f"
+	},
+	"Crimson Solace": {
+		"yaml_option": ["side_story_crimson_solace"], "sort_key": "3a"
+	},
+	"Ambivalent Vision": {
+		"yaml_option": ["side_story_ambivalent_vision"], "sort_key": "3b"
+	},
+	"Binary Enfold": {
+		"yaml_option": ["side_story_binary_enfold"], "sort_key": "3c"
+	},
+	"Shared Time": {
+		"yaml_option": ["side_story_shared_time"], "sort_key": "3d"
+	},
+	"Absolute Reason": {
+		"yaml_option": ["side_story_absolute_reason"], "sort_key": "3e"
+	},
+	"Sunset Radiance": {
+		"yaml_option": ["side_story_sunset_radiance"], "sort_key": "3f"
+	},
+	"Ephemeral Page": {
+		"yaml_option": ["side_story_ephemeral_page"], "sort_key": "3g"
+	},
+	"The Journey Onwards": {
+		"yaml_option": ["side_story_the_journey_onwards"], "sort_key": "3h"
+	},
+	"Esoteric Order": {
+		"yaml_option": ["side_story_esoteric_order"], "sort_key": "3i"
+	},
+	"Pale Tapestry": {
+		"yaml_option": ["side_story_pale_tapestry"], "sort_key": "3j"
+	},
+	"Light of Salvation": {
+		"yaml_option": ["side_story_light_of_salvation"], "sort_key": "3k"
+	},
+	"Divided Heart": {
+		"yaml_option": ["side_story_divided_heart"], "sort_key": "3l"
+	},
+	"Extant Anima": {
+		"yaml_option": ["side_story_extant_anima"], "sort_key": "3m"
+	},
+	"Chapter Experientia": {
+		"yaml_option": ["side_story_chapter_experientia"], "sort_key": "3n"
+	},
+	"3A - Crimson Solace": {
+		"yaml_option": ["side_story_crimson_solace"], "sort_key": "3a"
+	},
+	"3B - Ambivalent Vision": {
+		"yaml_option": ["side_story_ambivalent_vision"], "sort_key": "3b"
+	},
+	"3C - Binary Enfold": {
+		"yaml_option": ["side_story_binary_enfold"], "sort_key": "3c"
+	},
+	"3D - Shared Time": {
+		"yaml_option": ["side_story_shared_time"], "sort_key": "3d"
+	},
+	"3E - Absolute Reason": {
+		"yaml_option": ["side_story_absolute_reason"], "sort_key": "3e"
+	},
+	"3F - Sunset Radiance": {
+		"yaml_option": ["side_story_sunset_radiance"], "sort_key": "3f"
+	},
+	"3G - Ephemeral Page": {
+		"yaml_option": ["side_story_ephemeral_page"], "sort_key": "3g"
+	},
+	"3H - The Journey Onwards": {
+		"yaml_option": ["side_story_the_journey_onwards"], "sort_key": "3h"
+	},
+	"3I - Esoteric Order": {
+		"yaml_option": ["side_story_esoteric_order"], "sort_key": "3i"
+	},
+	"3J - Pale Tapestry": {
+		"yaml_option": ["side_story_pale_tapestry"], "sort_key": "3j"
+	},
+	"3K - Light of Salvation": {
+		"yaml_option": ["side_story_light_of_salvation"], "sort_key": "3k"
+	},
+	"3L - Divided Heart": {
+		"yaml_option": ["side_story_divided_heart"], "sort_key": "3l"
+	},
+	"3M - Extant Anima": {
+		"yaml_option": ["side_story_extant_anima"], "sort_key": "3m"
+	},
+	"3N - Chapter Experientia": {
+		"yaml_option": ["side_story_chapter_experientia"], "sort_key": "3n"
+	},
+	"4A - Bonus Song": {
+		"sort_key": "4a"
+	},
+	"Partner": {
+		"sort_key": "5a"
+	},
+	"Hard Gauge": {
+		"sort_key": "5b", "hidden": true
+	}
+}

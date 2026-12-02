@@ -1,0 +1,44 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.meta.schema.json",
+    "_comment": [ "remove the _ before a non-comment/info propertie to enable it",
+    "For more info use json schemas to get a description and allowed value for every properties",
+    "https://github.com/ManualForArchipelago/Manual/blob/main/docs/resources/json-schemas-for-world-devs.md"],
+    "docs": {
+        "_comment": [ "For more info on the possible documentation properties check schema and/or the github",
+            "https://github.com/ArchipelagoMW/Archipelago/blob/main/docs/world%20api.md#webworld-class"
+        ],
+        "apworld_description": [
+            "Arcaea is a story-based rhythm game for iOS and Android, featuring gameplay similar to Clone Hero or rhythm game arcade machines.",
+			"Its signature gimmick is an aerial track above the usual four lanes, and arc notes that act similar to holds but twist around the field.",
+			"This APWorld currently contains the Main Story up to Divine Oblivion, the penultimate pack of Act 2. (Shifting Veil is irrelevant and excluded.)",
+			"Items received are individual song unlocks and progressive chart difficulty per pack (Up to 3, or 4 for packs with Eternal charts).",
+			"If a song has a BYD or INS chart, a specific Integration/Inscription item must be received, and that pack's progressive difficulty must be at least 3 (FTR).",
+			"Checks sent out are clearing each song on a given difficulty, or grades EX and EX+ on any difficulty.",
+			"The player may choose to send collective lower difficulties/grades upon a clear. For example, a FTR clear could also send PST and PRS.",
+			"Initial song clears also give mcguffins to unlock each pack's 'boss' track. Exceptions are epilogues like Arcahv or Ember.",
+			"All pack bosses must be cleared on any difficulty to reach that Act's finale (Silent Answer and Divine Oblivion respectively)"
+        ],
+        "web": {
+            "_comment": "for more info check github https://github.com/ArchipelagoMW/Archipelago/blob/main/docs/world%20api.md#webworld-class",
+            "theme": "grass",
+            "bug_report_page": "https://discord.gg/T5bcsVHByx",
+            "tutorials": [
+                {
+                    "name": "Multiworld Setup Guide",
+                    "description": "A guide to setting up manual game integration for Archipelago multiworld games.",
+                    "language": "English",
+                    "file_name": "setup_en.md",
+                    "link": "setup/en",
+                    "_authors": ["Fuzzy"],
+                    "_comment": "if you don't include the authors it will use creator from game.json"
+                }
+            ],
+            "_options_presets": {
+                "Easy":{
+                    "Option1": true,
+                    "Option2": "potato"
+                }
+            }
+        }
+    }
+}

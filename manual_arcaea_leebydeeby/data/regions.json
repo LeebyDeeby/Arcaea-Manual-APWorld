@@ -1,0 +1,142 @@
+{
+  "Main Menu": {
+    "connects_to": [
+      "Eternal Core",
+      "Vicious Labyrinth",
+      "Luminous Sky",
+      "Adverse Prelude",
+      "Black Fate",
+      "Final Verdict",
+      "Lasting Eden",
+      "Severed Eden",
+      "Absolute Nihil",
+      "Lucent Historia",
+      "Liminal Eclipse",
+      "Divine Oblivion",
+	  "Crimson Solace",
+	  "Ambivalent Vision",
+	  "Binary Enfold",
+	  "Shared Time",
+	  "Absolute Reason",
+	  "Sunset Radiance",
+	  "Ephemeral Page",
+	  "The Journey Onwards",
+	  "Esoteric Order",
+	  "Pale Tapestry",
+	  "Light of Salvation",
+	  "Divided Heart",
+	  "Extant Anima",
+	  "Chapter Experientia"
+    ],
+    "requires": [],
+    "starting": true
+  },
+  "Eternal Core": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_1)} and {OptOne(|Pack Unlock - Eternal Core|)}"
+  },
+  "Vicious Labyrinth": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_1)} and {OptOne(|Pack Unlock - Vicious Labyrinth|)}"
+  },
+  "Luminous Sky": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_1)} and {OptOne(|Pack Unlock - Luminous Sky|)}"
+  },
+  "Adverse Prelude": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_1)} and {OptOne(|Pack Unlock - Adverse Prelude|)}"
+  },
+  "Black Fate": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_1)} and {OptOne(|Pack Unlock - Black Fate|)}"
+  },
+  "Final Verdict": {
+    "connects_to": ["Main Menu", "Silent Answer"],
+    "requires": "{YamlEnabled(include_act_1)} and {OptOne(|Pack Unlock - Final Verdict|)}"
+  },
+  "Silent Answer": {
+    "connects_to": ["Final Verdict"],
+    "requires": "{YamlEnabled(include_act_1)} and {OptOne(|@Act 1 Pack Clear:6|)} and |Partner - Hikari (Fatalis)|"
+  },
+  "Lasting Eden": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_2)} and {OptOne(|Pack Unlock - Lasting Eden|)}"
+  },
+  "Severed Eden": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_2)} and {OptOne(|Pack Unlock - Severed Eden|)}"
+  },
+  "Absolute Nihil": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_2)} and {OptOne(|Pack Unlock - Absolute Nihil|)}"
+  },
+  "Lucent Historia": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_2)} and {OptOne(|Pack Unlock - Lucent Historia|)}"
+  },
+  "Liminal Eclipse": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_2)} and {OptOne(|Pack Unlock - Liminal Eclipse|)}"
+  },
+  "Divine Oblivion": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(include_act_2)} and {OptOne(|@Act 2 Pack Clear:5|)} and |Partner - Insight|"
+  },
+  "Crimson Solace": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_crimson_solace)} and {OptOne(|Pack Unlock - Crimson Solace|)}"
+  },
+  "Ambivalent Vision": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_ambivalent_vision)} and {OptOne(|Pack Unlock - Ambivalent Vision|)}"
+  },
+  "Binary Enfold": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_binary_enfold)} and {OptOne(|Pack Unlock - Binary Enfold|)}"
+  },
+  "Shared Time": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_shared_time)} and {OptOne(|Pack Unlock - Shared Time|)}"
+  },
+  "Absolute Reason": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_absolute_reason)} and {OptOne(|Pack Unlock - Absolute Reason|)}"
+  },
+  "Sunset Radiance": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_sunset_radiance)} and {OptOne(|Pack Unlock - Sunset Radiance|)}"
+  },
+  "Ephemeral Page": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_ephemeral_page)} and {OptOne(|Pack Unlock - Ephemeral Page|)}"
+  },
+  "The Journey Onwards": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_the_journey_onwards)} and {OptOne(|Pack Unlock - The Journey Onwards|)}"
+  },
+  "Esoteric Order": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_esoteric_order)} and {OptOne(|Pack Unlock - Esoteric Order|)}"
+  },
+  "Pale Tapestry": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_pale_tapestry)} and {OptOne(|Pack Unlock - Pale Tapestry|)}"
+  },
+  "Light of Salvation": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_light_of_salvation)} and {OptOne(|Pack Unlock - Light of Salvation|)}"
+  },
+  "Divided Heart": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_divided_heart)} and {OptOne(|Pack Unlock - Divided Heart|)}"
+  },
+  "Extant Anima": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_extant_anima)} and {OptOne(|Pack Unlock - Extant Anima|)}"
+  },
+  "Chapter Experientia": {
+    "connects_to": ["Main Menu"],
+    "requires": "{YamlEnabled(side_story_chapter_experientia)} and {OptOne(|Pack Unlock - Chapter Experientia|)}"
+  }
+}

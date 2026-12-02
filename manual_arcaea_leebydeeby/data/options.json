@@ -1,0 +1,270 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
+    "_comment": "Add a _ before an option name to comment it out and it wont be added to the apworld",
+    "core": {
+		"goal":{
+            "type": "Choice",
+            "description": [
+				"Act 1 - Complete packs Eternal Core, Vicious Labyrinth, Luminous Sky, Adverse Prelude, Black Fate, Final Verdict, and reach Silent Answer.",
+				"Goal level is Callima Karma, unlocked after beating Testify and the other two Silent Answer levels.",
+				"Act 2 - Complete packs Lasting Eden 1 and 2, Absolute Nihil, Lucent Historia, Liminal Eclipse, and reach Divine Oblivion.",
+				"Goal level is ⊥⊬ (Sacrosanct), unlocked after beating DEINOS PHAINEN.",
+				"Arcaea - Both Callima Karma and Sacrosanct must be beaten in order to goal.",
+				"Note: Pack Append Shifting Veil is not required, as it plays no part in the vanilla game's story.\n"
+			],
+			"default": 0,
+            "allow_custom_value": false
+		},
+        "death_link": {
+            "default": false
+        },
+        "filler_traps": {
+            "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",
+            "values": {
+                "recommended": 20
+            }
+        }
+    },
+    "user": {
+		"include_act_1":{
+			"type": "Toggle",
+            "description": [
+				"Include all of Main Story Act 1"
+			]
+		},
+		"include_act_2":{
+			"type": "Toggle",
+            "description": [
+				"Include all of Main Story Act 2 (except for Shifting Veil, see notes for 'goal')"
+			]
+
+		},
+		"side_story_crimson_solace":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Crimson Solace"
+			]
+		},
+		"side_story_ambivalent_vision":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Ambivalent Vision"
+			]
+		},
+		"side_story_binary_enfold":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Binary Enfold"
+			]
+		},
+		"side_story_shared_time":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack append: Shared Time"
+			]
+		},
+		"side_story_absolute_reason":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Absolute Reason"
+			]
+		},
+		"side_story_sunset_radiance":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Sunset Radiance"
+			]
+		},
+		"side_story_ephemeral_page":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Ephemeral Page"
+			]
+		},
+		"side_story_the_journey_onwards":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack append: The Journey Onwards"
+			]
+		},
+		"side_story_esoteric_order":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Esoteric Order"
+			]
+		},
+		"side_story_pale_tapestry":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack append: Pale Tapestry"
+			]
+		},
+		"side_story_light_of_salvation":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack append: Light of Salvation"
+			]
+		},
+		"side_story_divided_heart":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Divided Heart"
+			]
+		},
+		"side_story_extant_anima":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack: Extant Anima"
+			]
+		},
+		"side_story_chapter_experientia":{
+			"type": "Toggle",
+            "description": [
+				"Include side story pack append: Chapter Experientia"
+			]
+		},
+        "songs_to_unlock_pragmatism":{
+            "type": "Range",
+            "description": [
+                "How many songs in Eternal Core must be completed on any difficulty to unlock its boss song, PRAGMATISM.\n",
+				"McGuffin name: 'Pragmatic Memory'"
+            ],
+            "range_start": 1,
+            "default": 6,
+            "range_end": 8,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_grievous_lady":{
+            "type": "Range",
+            "description": [
+                "How many songs in Vicious Labyrinth must be completed on any difficulty to unlock its boss song, Grievous Lady.\n",
+				"McGuffin name: 'Grievous Anomaly'"
+            ],
+            "range_start": 1,
+            "default": 4,
+            "range_end": 5,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_fracture_ray":{
+            "type": "Range",
+            "description": [
+                "How many songs in Luminous Sky must be completed on any difficulty to unlock its boss song, Fracture Ray.\n",
+				"McGuffin name: 'Fractured Shard'"
+            ],
+            "range_start": 1,
+            "default": 4,
+            "range_end": 5,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_ringed_genesis":{
+            "type": "Range",
+            "description": [
+                "How many songs in Adverse Prelude must be completed on any difficulty to unlock its boss song, Ringed Genesis.\n",
+				"McGuffin name: 'Ringed Premonition'"
+            ],
+            "range_start": 1,
+            "default": 3,
+            "range_end": 4,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_tempestissimo":{
+            "type": "Range",
+            "description": [
+                "How many songs in Black Fate must be completed on any difficulty to unlock its boss song, Tempestissimo.\n",
+				"McGuffin name: 'Storm of Glass Shards'"
+            ],
+            "range_start": 1,
+            "default": 4,
+            "range_end": 5,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_testify":{
+            "type": "Range",
+            "description": [
+                "How many songs in Final Verdict must be completed on any difficulty to unlock its boss song, Testify.\n",
+				"McGuffin name: 'Fragment of Hikari's Blade'"
+            ],
+            "range_start": 1,
+            "default": 5,
+            "range_end": 5,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_callima_karma":{
+            "type": "Range",
+            "description": [
+                "How many songs in Silent Answer must be completed on any difficulty to unlock its boss song, Callima Karma.\n",
+				"McGuffin name: 'Perfect Wish'"
+            ],
+            "range_start": 1,
+            "default": 2,
+            "range_end": 2,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_abstruse_dilemma":{
+            "type": "Range",
+            "description": [
+                "How many songs in Lasting Eden must be completed on any difficulty to unlock its boss song, Abstruse Dilemma.\n",
+				"McGuffin name: 'Abstruse Remnant'"
+            ],
+            "range_start": 1,
+            "default": 3,
+            "range_end": 4,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_arghena":{
+            "type": "Range",
+            "description": [
+                "How many songs in Severed Eden must be completed on any difficulty to unlock its boss song, Arghena.\n",
+				"McGuffin name: 'Edenic Irruption'"
+            ],
+            "range_start": 1,
+            "default": 3,
+            "range_end": 4,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_alter_ego":{
+            "type": "Range",
+            "description": [
+                "How many songs in Absolute Nihil must be completed on any difficulty to unlock its boss song, ALTER EGO.\n",
+				"McGuffin name: 'Nihilistic Irruption'"
+            ],
+            "range_start": 1,
+            "default": 3,
+            "range_end": 4,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_designant":{
+            "type": "Range",
+            "description": [
+                "How many songs in Lucent Historia must be completed on any difficulty to unlock its boss song, Designant.\n",
+				"McGuffin name: 'Lucent Ascension'"
+            ],
+            "range_start": 1,
+            "default": 4,
+            "range_end": 5,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_undying_macula":{
+            "type": "Range",
+            "description": [
+                "How many songs in Liminal Eclipse must be completed on any difficulty to unlock its boss song, Undying Macula.\n",
+				"McGuffin name: 'Undying Singularity'"
+            ],
+            "range_start": 1,
+            "default": 3,
+            "range_end": 4,
+			"group": "MacGuffin Options"
+        },
+        "songs_to_unlock_deinos_phainein":{
+            "type": "Range",
+            "description": [
+                "How many songs in Divine Oblivion must be completed on any difficulty to unlock its boss song, DEINOS PHAINEIN.\n",
+				"McGuffin name: 'Sigil of the Abyss'"
+            ],
+            "range_start": 1,
+            "default": 5,
+            "range_end": 5,
+			"group": "MacGuffin Options"
+        }
+    }
+}

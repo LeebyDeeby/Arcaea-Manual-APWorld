@@ -1,0 +1,77 @@
+only started to keep a changelog past beta 0.2 whoops :P
+basically until then it was just fixes to make the apworld playable and consistent with itself
+
+0.2.0: Side Story Update
+	Added Side Story packs, with all their relevant options
+
+0.2.1: Bug Fixes and Tweaks
+	Fixed inconsistencies with phrasing of The Journey Onwards
+	Added descriptions for side story toggles
+
+0.2.2: Cleaning Up Inconsistencies
+	Removed mysterious "Genesis - Clear BYD" location
+	Fixed requirement for Saint or Sinner BYD to also require FTR difficulty
+	Fixed some packs' songs being out of order (just under-the-hood sorting tweaks)
+	Fixed Arcahv being labelled BF-3 for some reason???
+	Fracture Ray is now correctly LS-X instead of just boring old LS-6
+	Fixed some miscellaneous labels that originally snuck past me:
+		Almost all side story BYD clears, since the template was copied from Party Vinyl
+		Only Vicious Anti Heroism survived this initially
+	Changed epilogue tracks (Arcahv, Ember, etc.) name scheme to __-XA, __-XB, etc.
+		This was previously DO-A and DO-B for post-Deinos tracks, but that places them before DO-X alphabetically
+
+0.3.0: Rework / Partner Update
+	Removed Progressive Pack Difficulties and checks for difficulty clears and grades
+	Old clear checks were:
+		Clear PST
+		Clear PRS
+		Clear FTR
+		Clear ETR/BYD/INS (if applicable)
+		Grade EX
+		Grade EX+
+		Local macguffin placement (in main story packs only)
+	New checks are instead:
+		Basic Clear
+		Clear With Hard Gauge
+		Clear ETR/BYD/INS (if applicable)
+		Experience [anomaly] (if applicable) (e.g. Aegleseeker - Find Deliverance)
+		Local macguffin placement
+	Specific items for Beyond Integration, Inscription, and pack-wide Eternal Charts still exist
+	Added 30 "Bonus Songs", similar to other rhythm game APs
+		This can be any 30 non-story songs (e.g. from collab packs, World Extend, etc.)
+		Each song has a Basic Clear and Hard Gauge check. (Todo: add BYD/ETR checks somehow?)
+
+0.3.1:	Critical Bug Fixes for 3.0
+	Consolidated the mysterious duplicate goal options
+	Added missing Eternal Charts items for Extant Anima and Chapter Experientia
+	Fixed typo in regions.json by requiring "Pack Unlock - x" instead of "Pack - x"
+	Added trailing zeroes to bonus songs 1-9 to fix alphabetic sorting
+	Removed Hard and Easy Gauge partners from starting item list
+		Also removed Hikari Zero from the same list (won't make people suffer THAT much)
+1.0: Cleanup For Release Finally!
+	Partner list is no longer my personal unlocked partners
+		Removed all non-story World Mode and event partners (rip Tairitsu & Chuni Penguin)
+		Added side story partners I don't have
+	Placed side story partners in their respective categories so they're excluded when their side story is
+	Added missing anomaly effect ("Nullify") for DEINOS PHAINEIN
+	
+
+Update Roadmap (CONTENT WARNING: YAPPING)
+
+v1.1 (priority):
+	-Consolidate the redundant "goal act" and "include/exclude acts" settings
+
+~Near-ish Future~
+	-Add traps
+		-Drop Everything and Play Dropdead (self-explanatory. any non-BYD difficulty, doesn't give a check)
+		-Slow Note Speed Trap (next song must be played at the lowest note speed setting)
+		-Get Tempested/Testified/Nullified (next song must be cleared as Tempest Tairitsu, Fatalis Hikari, or Nullified Lacrymira. Does not grant special checks)
+
+~Farther Future~
+	-Rework difficulty or grade requirements?
+		(Two options would be either "EX+ on PRS, EX on FTR" with a hard Play Rating cap in options, or "within 100,000 of highscore on Difficulty")
+		(Or maybe even thresholds for PR on certain tracks, e.g. "at least a 10 on a [9.0]" = >EX)
+	-Potentialsanity? (provide calculator for total player potential, variable (option?) checks for thresholds, like one every 0.1 for up to the limit in options)
+		Reminder: potential past v7.0(game) is top 50 play ratings, with top 10 being doubled.
+		Play rating is +-0 from chart constant at 9,500,000, +1 at 9,800,000, +1.5 at 9,900,000, and +2 at PM. Linear between that
+		You'd have to look up chart constants UNLESS it's listed somewhere in the manual client somehow

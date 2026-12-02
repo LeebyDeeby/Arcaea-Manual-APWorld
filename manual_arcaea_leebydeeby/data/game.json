@@ -1,0 +1,106 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "Arcaea",
+  "creator": "LeebyDeeby",
+  "filler_item_name": "0 Fragments",
+  "starting_items": [
+    {
+		"items": [
+		"Partner - Tairitsu",
+		"Partner - Saya",
+		"Partner - Maya",
+		"Partner - Tairitsu (Axium)",
+		"Partner - Hikari (Zero)",
+		"Partner - Reunion Hikari and Tairitsu",
+		],
+		"random": 1
+	},
+    {
+		"items": [
+        "Pack Unlock - Eternal Core",
+        "Pack Unlock - Vicious Labyrinth",
+		"Pack Unlock - Luminous Sky",
+        "Pack Unlock - Adverse Prelude",
+		"Pack Unlock - Black Fate",
+		"Pack Unlock - Lasting Eden",
+		"Pack Unlock - Severed Eden",
+		"Pack Unlock - Absolute Nihil",
+		"Pack Unlock - Lucent Historia",
+		"Pack Unlock - Liminal Eclipse"
+		],
+		"random": 1
+    },
+	{
+		"if_previous_item": "Pack Unlock - Eternal Core",
+		"item_categories": [
+		"Eternal Core Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Vicious Labyrinth",
+		"item_categories": [
+		"Vicious Labyrinth Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Luminous Sky",
+		"item_categories": [
+		"Luminous Sky Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Adverse Prelude",
+		"item_categories": [
+		"Adverse Prelude Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Black Fate",
+		"item_categories": [
+		"Black Fate Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Lasting Eden",
+		"item_categories": [
+		"Lasting Eden Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Severed Eden",
+		"item_categories": [
+		"Severed Eden Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Absolute Nihil",
+		"item_categories": [
+		"Absolute Nihil Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Lucent Historia",
+		"item_categories": [
+		"Lucent Historia Level"
+		],
+		"random": 1
+	},
+	{
+		"if_previous_item": "Pack Unlock - Liminal Eclipse",
+		"item_categories": [
+		"Liminal Eclipse Level"
+		],
+		"random": 1
+	}
+  ],
+  "death_link": true,
+  "starting_index": 1
+}
